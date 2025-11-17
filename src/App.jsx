@@ -152,8 +152,8 @@ export default function TimeHQLanding() {
                 {/* INTERIOR SECTION */}
                 <section className="mt-16">
                     <div className="text-center mb-12">
-                        <h3 className="text-4xl lg:text-5xl font-bold text-amber-100">Experience the Ambience</h3>
-                        <p className="text-amber-200/80 mt-3 text-lg">Where every corner tells a story</p>
+                        <h3 className="text-4xl lg:text-5xl font-bold text-gray-900">Experience the Ambience</h3>
+                        <p className="text-gray-700 mt-3 text-lg">Where every corner tells a story</p>
                     </div>
                     <div className="grid md:grid-cols-2 gap-8">
                         <div className="relative rounded-2xl overflow-hidden shadow-xl group">
@@ -217,8 +217,8 @@ export default function TimeHQLanding() {
                 {/* MENU SECTION */}
                 <section id="menu" className="mt-16">
                     <div className="text-center mb-12">
-                        <h3 className="text-4xl lg:text-5xl font-bold text-amber-100">Our Menu</h3>
-                        <p className="mt-3 text-amber-200/80 text-lg">
+                        <h3 className="text-4xl lg:text-5xl font-bold text-gray-900">Our Menu</h3>
+                        <p className="mt-3 text-gray-700 text-lg">
                             A curated culinary experience
                         </p>
                     </div>
