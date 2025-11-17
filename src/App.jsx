@@ -408,38 +408,6 @@ export default function TimeHQLanding() {
                     </div>
                 </section>
 
-                {/* LOCATION */}
-                <section className="mt-16 bg-gradient-to-br from-orange-50/95 via-amber-50/90 to-yellow-50/85 backdrop-blur-md rounded-3xl shadow-2xl p-10 grid lg:grid-cols-2 gap-10 items-center border border-orange-200/40">
-                    <div>
-                        <h3 className="text-4xl lg:text-5xl font-bold text-gray-900 mb-4">Visit Us</h3>
-                        <address className="not-italic text-gray-600 text-lg leading-relaxed mb-6">
-                            Tower Square, 4th Floor<br />
-                            Mahakal Sampann, Varah Mihir Marg<br />
-                            Ujjain, Madhya Pradesh 456010
-                        </address>
-                        <a
-                            href="https://maps.app.goo.gl/Di5nVx4jzihEmf2f7"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className="inline-block px-8 py-4 rounded-full bg-gradient-to-r from-amber-600 to-orange-600 text-white font-semibold shadow-lg hover:shadow-xl hover:scale-105 transition-all"
-                        >
-                            Get Directions
-                        </a>
-                    </div>
-                    <div className="rounded-2xl overflow-hidden h-96 shadow-xl">
-                        <iframe
-                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3667.5234567!2d75.78490000000001!3d23.1765!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3963037c35d6c7a7%3A0x123456789!2sTime%20Headquarters!5e0!3m2!1sen!2sin!4v1234567890123!5m2!1sen!2sin"
-                            width="100%"
-                            height="100%"
-                            style={{ border: 0 }}
-                            allowFullScreen=""
-                            loading="lazy"
-                            referrerPolicy="no-referrer-when-downgrade"
-                            title="Time Headquarters Location"
-                        ></iframe>
-                    </div>
-                </section>
-
                 {/* CTA */}
                 <section id="reserve" className="mt-16 mb-16 bg-gradient-to-br from-amber-600 via-orange-600 to-yellow-600 rounded-3xl p-12 text-center shadow-2xl">
                     <h3 className="text-4xl lg:text-5xl font-bold text-white mb-4">Experience Time</h3>
