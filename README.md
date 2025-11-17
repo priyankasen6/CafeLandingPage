@@ -1,6 +1,6 @@
 # ☕ Time Headquarters - Café Landing Page
 
-A beautiful, modern landing page for **Time Headquarters** café in Ujjain. Built with React, Vite, Tailwind CSS, and Swiper.js featuring smooth animations, pastel gradients, and responsive design.
+A beautiful, modern landing page for **Time Headquarters** café. Built with React, Vite, Tailwind CSS, and Swiper.js featuring smooth animations, pastel gradients, and responsive design.
 
 ## ✨ Features
 
@@ -248,7 +248,7 @@ Feel free to fork this project and customize it for your own café or restaurant
 
 ## 📄 License
 
-© 2025 Time Headquarters • Ujjain
+© 2025 Time Headquarters
 
 ---
 
