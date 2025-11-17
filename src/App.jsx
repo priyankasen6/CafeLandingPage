@@ -428,7 +428,7 @@ export default function TimeHQLanding() {
                 </section>
 
                 <footer className="text-center text-gray-500 pb-12">
-                    <p className="text-sm">© {new Date().getFullYear()} Time Headquarters • Ujjain</p>
+                    <p className="text-sm">© {new Date().getFullYear()} Time Headquarters</p>
                 </footer>
             </main>
         </div>
